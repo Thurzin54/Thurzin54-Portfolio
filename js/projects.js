@@ -201,6 +201,24 @@ const PROJECTS = [
 
         description:
             "For that game, I did general bug fixing, map improvement and UI fixing."
+    },
+
+
+    {
+        url:
+            "https://www.roblox.com/games/136680208905701/Idle-Ball-Bounce",
+
+        description:
+            "I was responsible for general bug fixing, spin wheel, achievements and implementation of a new world."
+    },
+
+
+    {
+        url:
+            "https://www.roblox.com/games/122216176958450/Steal-A-Seed",
+
+        description:
+            "I was responsible for a huge update in the game that introduced trading system, admin abuse, seeds selling system (like grow a garden), +20 new plants and seed, shop UI improvement, new items, new codes, new area and more."
     }
 
 ];
